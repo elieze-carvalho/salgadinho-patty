@@ -3520,3 +3520,45 @@ html, body {
         max-height: none !important;
     }
 }
+
+/* ==========================================
+   IGUALA A ALTURA DOS 3 BANNERS DO CARROSSEL À DO BANNER 1 (PC E CELULAR)
+========================================== */
+.patty-carousel .carousel-slide {
+    height: 450px !important;
+    min-height: 450px !important;
+    max-height: 450px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+.patty-carousel .carousel-slide .container.carousel-grid {
+    height: 100% !important;
+    align-items: center !important;
+}
+
+/* Limita a foto do Slide 2 para ter a mesma altura visual das mascotes do Slide 1 */
+.patty-carousel .slide-b2b .slide-photo-frame {
+    max-height: 330px !important;
+    width: auto !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+    display: block !important;
+}
+
+@media (max-width: 860px) {
+    .patty-carousel .carousel-slide {
+        height: 560px !important;
+        min-height: 560px !important;
+        max-height: 560px !important;
+        padding-top: 24px !important;
+        padding-bottom: 36px !important;
+    }
+
+    .patty-carousel .slide-b2b .slide-photo-frame {
+        max-height: 210px !important;
+        width: auto !important;
+        max-width: 100% !important;
+    }
+}
