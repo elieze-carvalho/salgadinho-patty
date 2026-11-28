@@ -3528,7 +3528,7 @@ html, body {
 }
 
 /* ==========================================
-   BANNERS DO TAMANHO DA TELA INTEIRA NO PC (100vh) E CELULAR INTACTO
+   BANNERS TELA INTEIRA NO PC + IMAGEM HORIZONTAL GRANDE NO 2º BANNER DO CELULAR
 ========================================== */
 .patty-carousel .carousel-slide {
     height: calc(100vh - 78px) !important;
@@ -3554,16 +3554,30 @@ html, body {
 
 @media (max-width: 860px) {
     .patty-carousel .carousel-slide {
-        height: 560px !important;
-        min-height: 560px !important;
-        max-height: 560px !important;
+        height: 620px !important;
+        min-height: 620px !important;
+        max-height: 620px !important;
         padding-top: 24px !important;
         padding-bottom: 36px !important;
     }
 
-    .patty-carousel .slide-b2b .slide-photo-frame {
-        max-height: 210px !important;
-        width: auto !important;
+    .patty-carousel .slide-b2b .carousel-visual {
+        width: 100% !important;
         max-width: 100% !important;
+        padding: 0 !important;
+        margin-top: 14px !important;
+    }
+
+    .patty-carousel .slide-b2b .slide-photo-frame {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        max-height: 285px !important;
+        object-fit: cover !important;
+        border-radius: 16px !important;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35) !important;
+        margin: 0 auto !important;
+        display: block !important;
     }
 }
+
