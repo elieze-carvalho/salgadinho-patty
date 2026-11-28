@@ -3490,20 +3490,26 @@ html, body {
 }
 
 @media (max-width: 860px) {
-    .patty-carousel .slide-b2b {
-        background-image: 
-            linear-gradient(180deg, rgba(205, 115, 115, 0.74) 0%, rgba(255, 255, 255, 0.38) 55%, rgba(249, 238, 238, 0.16) 100%),
-            url('imagens/banner-cafe-patty.jpg') !important;
-        background-position: center bottom !important;
-    }
-
+    .patty-carousel .slide-brand,
     .patty-carousel .slide-partners {
         background-image: 
-            linear-gradient(180deg, rgba(242, 251, 69, 0.74) 0%, rgba(230, 251, 48, 0.38) 55%, rgba(222, 237, 53, 0.16) 100%),
+            linear-gradient(180deg, rgba(6, 78, 59, 0.78) 0%, rgba(6, 78, 59, 0.45) 55%, rgba(6, 78, 59, 0.20) 100%),
             url('imagens/banner-cafe-patty.jpg') !important;
+        background-size: cover !important;
         background-position: center bottom !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .patty-carousel .slide-b2b {
+        background-image: 
+            linear-gradient(180deg, rgba(127, 29, 29, 0.78) 0%, rgba(127, 29, 29, 0.45) 55%, rgba(127, 29, 29, 0.20) 100%),
+            url('imagens/banner-cafe-patty.jpg') !important;
+        background-size: cover !important;
+        background-position: center bottom !important;
+        background-repeat: no-repeat !important;
     }
 }
+
 
 /* ==========================================
    GARANTE QUE A IMAGEM PATTY APAREÇA VISÍVEL APENAS NO CELULAR
