@@ -3209,3 +3209,167 @@ header.header .btn-nav {
         aspect-ratio: auto !important;
     }
 }
+
+/* ==========================================
+   CONTÉM A TABELA DE REVENDA NO CELULAR SEM FAIXA BRANCA NO RODAPÉ
+========================================== */
+#tabela-revenda,
+#tabela-revenda .container {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+.table-responsive {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+}
+
+footer.footer {
+    width: 100% !important;
+    clear: both !important;
+    position: relative !important;
+}
+
+/* ==========================================
+   EVITA CORTE NAS ETIQUETAS DAS MASCOTES LATERAIS NO CELULAR
+========================================== */
+@media (max-width: 860px) {
+    .visual-trio .flavor-pill {
+        font-size: 0.72rem !important;
+        padding: 4px 10px !important;
+        z-index: 30 !important;
+    }
+
+    /* Mascote da esquerda (Bacon): alinha o balão para dentro à esquerda */
+    .visual-trio .mascote-item:first-child .flavor-pill {
+        left: 0 !important;
+        right: auto !important;
+        transform: translateY(0) !important;
+    }
+
+    /* Mascote da direita (Cebola & Salsa): alinha o balão para dentro à direita */
+    .visual-trio .mascote-item:last-child .flavor-pill {
+        right: 0 !important;
+        left: auto !important;
+        transform: translateY(0) !important;
+    }
+}
+
+/* ==========================================
+   FUNDO REALISTA COM VÉU VERDE SUAVE ATRÁS DAS MASCOTES
+========================================== */
+.patty-carousel .carousel-slide:first-child {
+    background-image: 
+        linear-gradient(90deg, rgba(6, 78, 59, 0.82) 0%, rgba(6, 78, 59, 0.45) 48%, rgba(6, 78, 59, 0.18) 100%),
+        url('imagens/banner-cafe-patty.jpg') !important;
+    background-size: cover !important;
+    background-position: center right !important;
+    background-repeat: no-repeat !important;
+}
+
+@media (max-width: 860px) {
+    .patty-carousel .carousel-slide:first-child {
+        background-image: 
+            linear-gradient(180deg, rgba(6, 78, 59, 0.82) 0%, rgba(6, 78, 59, 0.45) 55%, rgba(6, 78, 59, 0.20) 100%),
+            url('imagens/banner-cafe-patty.jpg') !important;
+        background-position: center bottom !important;
+    }
+}
+
+/* ==========================================
+   VÍDEOS VERTICAIS ESTILO INSTAGRAM / REELS (9:16)
+========================================== */
+.reels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 320px));
+    justify-content: center;
+    gap: 28px;
+    margin-top: 24px;
+}
+
+.reel-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 14px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.reel-frame {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    background: #0f172a;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.reel-frame video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.reel-card h3 {
+    font-size: 1.08rem;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.reel-card p {
+    font-size: 0.88rem;
+    color: #475569;
+    margin: 0;
+}
+/* ==========================================
+   FORÇA TODOS OS CARDS DE VÍDEO PARA VERTICAL (9:16 ESTILO INSTAGRAM)
+========================================== */
+#videos .videos-grid,
+#videos .reels-grid,
+.videos-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 320px)) !important;
+    justify-content: center !important;
+    gap: 28px !important;
+}
+
+#videos .video-card,
+#videos .reel-card,
+.video-card {
+    width: 100% !important;
+    max-width: 320px !important;
+    margin: 0 auto !important;
+}
+
+#videos .video-wrapper,
+#videos .video-container,
+#videos .reel-frame,
+#videos video,
+#videos iframe {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 9 / 16 !important;
+    object-fit: cover !important;
+    border-radius: 16px !important;
+}
+
+/* ==========================================
+   FOTO FOTORREALISTA NOS CARDS DE TERCEIRIZAÇÃO
+========================================== */
+.card-terceirizacao-foto {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+    border: 1px solid rgba(220, 38, 38, 0.18);
+    display: block;
+}
