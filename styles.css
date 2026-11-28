@@ -3373,3 +3373,57 @@ footer.footer {
     border: 1px solid rgba(220, 38, 38, 0.18);
     display: block;
 }
+
+/* ==========================================
+   CORREÇÃO DEFINITIVA: TRAVA O ASSISTENTE E ESTABILIZA O CARROSSEL NO INDEX
+========================================== */
+html, body {
+    overflow-x: hidden !important;
+}
+
+/* Trava o botão e a caixa do Assistente Patty 100% imóveis no canto inferior direito */
+.patty-ai-launcher,
+#pattyAiBtn {
+    position: fixed !important;
+    right: 22px !important;
+    bottom: 22px !important;
+    left: auto !important;
+    top: auto !important;
+    z-index: 99999 !important;
+    animation: none !important;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease !important;
+    transform: translateZ(0) !important;
+    will-change: auto !important;
+}
+
+.patty-ai-box,
+#pattyAiBox {
+    position: fixed !important;
+    right: 22px !important;
+    bottom: 84px !important;
+    left: auto !important;
+    top: auto !important;
+    z-index: 99999 !important;
+    transform: translateZ(0) !important;
+}
+
+/* Impede que o carrossel do topo mude de altura ao trocar de slide e cause tremor na página */
+.patty-carousel {
+    overflow: hidden !important;
+}
+
+@media (max-width: 860px) {
+    .patty-ai-launcher,
+    #pattyAiBtn {
+        right: 16px !important;
+        bottom: 16px !important;
+    }
+
+    .patty-ai-box,
+    #pattyAiBox {
+        right: 16px !important;
+        left: 16px !important;
+        bottom: 76px !important;
+        width: auto !important;
+    }
+}
