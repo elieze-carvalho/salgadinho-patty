@@ -73,7 +73,7 @@
                 <a href="patty.html">Salgadinho Patty</a>
                 <a href="terceirizacao.html" class="active-link-b2b">Terceirização</a>
                 <a href="parceiros.html">Parceiros</a>
-                <button type="button" class="btn-nav btn-nav-b2b" onclick="(function(){ const base = ['https://', 'api.', 'whatsapp.', 'com/send?phone='].join(''); const a = document.createElement('a'); a.href = base + '5551996033749&text=' + encodeURIComponent('Olá! Vim pela página de Terceirização do site e gostaria de orçar a produção da minha própria marca.'); a.target = '_blank'; a.rel = 'noopener noreferrer'; document.body.appendChild(a); a.click(); document.body.removeChild(a); })()">Orçar Produção</button>
+                <button type="button" class="btn-nav btn-nav-b2b" onclick="(function(){ const base = ['https://', 'api.', 'whatsapp.', 'com/send?phone='].join(''); const a = document.createElement('a'); a.href = base + '5551984086518&text=' + encodeURIComponent('Olá! Vim pela página de Terceirização do site e gostaria de orçar a produção da minha própria marca.'); a.target = '_blank'; a.rel = 'noopener noreferrer'; document.body.appendChild(a); a.click(); document.body.removeChild(a); })()">Orçar Produção</button>
             </nav>
         </div>
     </header>
@@ -89,13 +89,13 @@
                 <h1>Lance ou escale a sua própria marca de salgadinhos sem investir em fábrica</h1>
                 <p>Você cuida da sua marca e da venda; nós cuidamos de toda a produção industrial com padronização, tecnologia e segurança alimentar.</p>
                 <div class="page-hero-actions">
-                    <button type="button" class="btn btn-whatsapp" onclick="(function(){ const base = ['https://', 'api.', 'whatsapp.', 'com/send?phone='].join(''); const a = document.createElement('a'); a.href = base + '5551996033749&text=' + encodeURIComponent('Olá! Vim pela página de Terceirização do site da Indústria de Alimentos Patty e gostaria de orçar o meu projeto.'); a.target = '_blank'; a.rel = 'noopener noreferrer'; document.body.appendChild(a); a.click(); document.body.removeChild(a); })()">Orçar Meu Projeto</button>
+                    <button type="button" class="btn btn-whatsapp" onclick="(function(){ const base = ['https://', 'api.', 'whatsapp.', 'com/send?phone='].join(''); const a = document.createElement('a'); a.href = base + '5551984086518&text=' + encodeURIComponent('Olá! Vim pela página de Terceirização do site da Indústria de Alimentos Patty e gostaria de orçar o meu projeto.'); a.target = '_blank'; a.rel = 'noopener noreferrer'; document.body.appendChild(a); a.click(); document.body.removeChild(a); })()">Orçar Meu Projeto</button>
 
                     <a href="#como-funciona" class="btn btn-outline-secondary">Ver Etapas do Processo</a>
                 </div>
             </div>
             <div class="page-hero-media">
-                <img src="imagens/terceirizacao3.jpg" alt="Terceirização de Salgadinhos - Sua Marca Aqui" class="page-hero-img">
+                <img src="imagens/terceirizacao-realista.jpg" alt="Terceirização de Salgadinhos - Sua Marca Aqui" class="page-hero-img">
             </div>
         </div>
     </section>
@@ -266,7 +266,7 @@
         document.getElementById('btnEnviarDiagnosticoWA').addEventListener('click', function() {
             const base = ['https://', 'api.', 'whatsapp.', 'com/send?phone='].join('');
             const a = document.createElement('a');
-            a.href = base + '5551996033749&text=' + encodeURIComponent(mensagemFinalWA);
+            a.href = base + '5551984086518&text=' + encodeURIComponent(mensagemFinalWA);
             a.target = '_blank';
             a.rel = 'noopener noreferrer';
             document.body.appendChild(a);
@@ -490,16 +490,19 @@
             msgs.scrollTop = msgs.scrollHeight;
         }
 
-        function openWA(texto) {
+                function openWA(texto) {
+            const isPattyRevenda = /tabela de revenda|revender|salgadinho patty/i.test(texto);
+            const fone = isPattyRevenda ? '5551999856410' : '5551984086518';
             const base = ['https://', 'api.', 'whatsapp.', 'com/send?phone='].join('');
             const a = document.createElement('a');
-            a.href = base + '5551996033749&text=' + encodeURIComponent(texto);
+            a.href = base + fone + '&text=' + encodeURIComponent(texto);
             a.target = '_blank';
             a.rel = 'noopener noreferrer';
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
         }
+
 
         function showInitialOptions() {
             opts.innerHTML =
