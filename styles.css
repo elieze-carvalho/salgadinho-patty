@@ -3564,3 +3564,42 @@ html, body {
         background-position: center bottom !important;
     }
 }
+
+/* ==========================================
+   PADRONIZA A ALTURA EXATA DOS 3 BANNERS DO CARROSSEL (PC E CELULAR)
+========================================== */
+.patty-carousel .carousel-track {
+    align-items: stretch !important;
+}
+
+.patty-carousel .carousel-slide {
+    height: 460px !important;
+    min-height: 460px !important;
+    max-height: 460px !important;
+    display: flex !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+.patty-carousel .carousel-slide .container {
+    width: 100% !important;
+}
+
+/* No celular, todos os 3 slides ficam com a mesma altura fixa sem empurrar a página */
+@media (max-width: 860px) {
+    .patty-carousel .carousel-slide {
+        height: 540px !important;
+        min-height: 540px !important;
+        max-height: 540px !important;
+        padding-top: 24px !important;
+        padding-bottom: 36px !important;
+        align-items: flex-start !important;
+    }
+
+    .patty-carousel .slide-photo-frame {
+        max-height: 190px !important;
+        width: auto !important;
+        max-width: 100% !important;
+    }
+}
