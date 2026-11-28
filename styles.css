@@ -3504,3 +3504,19 @@ html, body {
         background-position: center bottom !important;
     }
 }
+
+/* ==========================================
+   GARANTE QUE A IMAGEM PATTY APAREÇA VISÍVEL APENAS NO CELULAR
+========================================== */
+@media (max-width: 860px) {
+    .path-brand .path-card-media,
+    .path-brand .hero-card-img {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 180px !important;
+        max-height: none !important;
+    }
+}
