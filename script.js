@@ -1,9 +1,13 @@
 
-   function abrirChat(mensagem) {
+      const FONE_PATTY = '5551999856410';
+    const FONE_TERCEIRIZACAO = '5551984086518';
+
+    function abrirChat(mensagem, numero = FONE_PATTY) {
         const prefixo = ['https://', 'api.', 'whatsapp.', 'com/send?phone='].join('');
-        const destino = prefixo + FONE + '&text=' + encodeURIComponent(mensagem);
+        const destino = prefixo + numero + '&text=' + encodeURIComponent(mensagem);
         window.open(destino, '_blank', 'noopener,noreferrer');
     }
+
 
 
 
@@ -16,7 +20,7 @@
         menuToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
     }
 
-    // Formulário da página inicial
+        // Formulário da página inicial
     const form = document.getElementById('whatsappForm');
     if (form) {
         form.addEventListener('submit', (e) => {
@@ -25,9 +29,12 @@
             const cidade = document.getElementById('cidade').value.trim();
             const interesse = document.getElementById('interesse').value;
 
-            const objetivo = interesse === 'revenda'
-                ? 'Revender / Distribuir Salgadinho Patty'
-                : 'Terceirização (Produzir minha própria marca)';
+            const isTerceirizacao = interesse === 'terceirizacao';
+            const numeroDestino = isTerceirizacao ? '5551984086518' : '5551999856410';
+
+            const objetivo = isTerceirizacao
+                ? 'Terceirização (Produzir minha própria marca)'
+                : 'Revender / Distribuir Salgadinho Patty';
 
             const msg =
                 'Olá! Preenchi o formulário no site:\n\n' +
@@ -35,7 +42,7 @@
                 '*Cidade / Estado:* ' + cidade + '\n' +
                 '*Objetivo:* ' + objetivo;
 
-            abrirChat(msg);
+            abrirChat(msg, numeroDestino);
         });
     }
 
