@@ -3492,14 +3492,14 @@ html, body {
 @media (max-width: 860px) {
     .patty-carousel .slide-b2b {
         background-image: 
-            linear-gradient(180deg, rgba(205, 115, 115, 0.74) 0%, rgba(255, 255, 255, 0.38) 55%, rgba(249, 238, 238, 0.16) 0%),
+            linear-gradient(180deg, rgba(205, 115, 115, 0.74) 0%, rgba(255, 255, 255, 0.38) 55%, rgba(249, 238, 238, 0.16) 100%),
             url('imagens/banner-cafe-patty.jpg') !important;
         background-position: center bottom !important;
     }
 
     .patty-carousel .slide-partners {
         background-image: 
-            linear-gradient(180deg, rgba(242, 251, 69, 0.74) 0%, rgba(230, 251, 48, 0.38)0%, rgba(222, 237, 53, 0.16) 0%),
+            linear-gradient(180deg, rgba(242, 251, 69, 0.74) 0%, rgba(230, 251, 48, 0.38) 55%, rgba(222, 237, 53, 0.16) 100%),
             url('imagens/banner-cafe-patty.jpg') !important;
         background-position: center bottom !important;
     }
@@ -3522,12 +3522,12 @@ html, body {
 }
 
 /* ==========================================
-   IGUALA A ALTURA DOS 3 BANNERS DO CARROSSEL À DO BANNER 1 (PC E CELULAR)
+   BANNERS GRANDES NO PC (580px) E CELULAR PERFEITO (560px)
 ========================================== */
 .patty-carousel .carousel-slide {
-    height: 450px !important;
-    min-height: 450px !important;
-    max-height: 450px !important;
+    height: 580px !important;
+    min-height: 580px !important;
+    max-height: 580px !important;
     box-sizing: border-box !important;
     overflow: hidden !important;
 }
@@ -3537,9 +3537,8 @@ html, body {
     align-items: center !important;
 }
 
-/* Limita a foto do Slide 2 para ter a mesma altura visual das mascotes do Slide 1 */
 .patty-carousel .slide-b2b .slide-photo-frame {
-    max-height: 330px !important;
+    max-height: 430px !important;
     width: auto !important;
     max-width: 100% !important;
     object-fit: contain !important;
