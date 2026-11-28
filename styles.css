@@ -3467,3 +3467,36 @@ html, body {
         display: block !important;
     }
 }
+
+/* ==========================================
+   CORRIGE O CORTE DAS IMAGENS NOS CARDS DA HERO SECTION (PC E CELULAR)
+========================================== */
+.path-card-media,
+.path-card-media .hero-card-img,
+.hero-card-img {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+@media (max-width: 860px) {
+    .path-card,
+    .path-card-media {
+        overflow: visible !important;
+        height: auto !important;
+        max-height: none !important;
+    }
+
+    .path-card-media .hero-card-img,
+    .hero-card-img {
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+        border-radius: 14px 14px 0 0 !important;
+    }
+}
