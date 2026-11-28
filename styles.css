@@ -3444,7 +3444,7 @@ html, body {
 }
 
 /* ==========================================
-   CORRIGE O CORTE DA FOTO DE TERCEIRIZAÇÃO APENAS NO CELULAR
+   CORRIGE O CORTE NO BANNER E PADRONIZA OS DOIS CARDS DO MESMO TAMANHO
 ========================================== */
 @media (max-width: 860px) {
     .patty-carousel .slide-b2b .carousel-visual {
@@ -3468,35 +3468,52 @@ html, body {
     }
 }
 
-/* ==========================================
-   CORRIGE O CORTE DAS IMAGENS NOS CARDS DA HERO SECTION (PC E CELULAR)
-========================================== */
-.path-card-media,
+.bifurcation-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    align-items: stretch !important;
+    gap: 28px !important;
+}
+
+.path-card {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+}
+
+.path-card-media {
+    width: 100% !important;
+    aspect-ratio: 16 / 9 !important;
+    height: auto !important;
+    overflow: hidden !important;
+    position: relative !important;
+    background: #f1f5f9 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
 .path-card-media .hero-card-img,
 .hero-card-img {
     width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    aspect-ratio: auto !important;
+    height: 100% !important;
     object-fit: contain !important;
     display: block !important;
 }
 
+.path-card-body {
+    flex: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+}
+
 @media (max-width: 860px) {
-    .path-card,
-    .path-card-media {
-        overflow: visible !important;
-        height: auto !important;
-        max-height: none !important;
+    .bifurcation-grid {
+        grid-template-columns: 1fr !important;
     }
 
-    .path-card-media .hero-card-img,
-    .hero-card-img {
-        width: 100% !important;
-        height: auto !important;
-        max-height: none !important;
-        object-fit: contain !important;
-        border-radius: 14px 14px 0 0 !important;
+    .path-card-media {
+        aspect-ratio: 16 / 9 !important;
     }
 }
