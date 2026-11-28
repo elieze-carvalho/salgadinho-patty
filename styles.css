@@ -3443,9 +3443,6 @@ html, body {
     margin: 0 auto !important;
 }
 
-/* ==========================================
-   CORRIGE O CORTE NO BANNER E PADRONIZA OS DOIS CARDS DO MESMO TAMANHO
-========================================== */
 @media (max-width: 860px) {
     .patty-carousel .slide-b2b .carousel-visual {
         width: 100% !important;
@@ -3468,6 +3465,9 @@ html, body {
     }
 }
 
+/* ==========================================
+   EXIBE AS DUAS FOTOS INTEIRAS SEM CORTAR E MANTÉM OS CARDS IGUAIS
+========================================== */
 .bifurcation-grid {
     display: grid !important;
     grid-template-columns: repeat(2, 1fr) !important;
@@ -3479,24 +3479,34 @@ html, body {
     display: flex !important;
     flex-direction: column !important;
     height: 100% !important;
+    overflow: hidden !important;
 }
 
 .path-card-media {
     width: 100% !important;
-    aspect-ratio: 16 / 9 !important;
-    height: auto !important;
+    height: 290px !important;
+    aspect-ratio: auto !important;
     overflow: hidden !important;
     position: relative !important;
-    background: #f1f5f9 !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
+}
+
+.path-brand .path-card-media {
+    background: linear-gradient(135deg, #064e3b 0%, #047857 100%) !important;
+}
+
+.path-b2b .path-card-media {
+    background: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 100%) !important;
 }
 
 .path-card-media .hero-card-img,
 .hero-card-img {
     width: 100% !important;
     height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
     object-fit: contain !important;
     display: block !important;
 }
@@ -3514,6 +3524,43 @@ html, body {
     }
 
     .path-card-media {
-        aspect-ratio: 16 / 9 !important;
+        height: 240px !important;
+    }
+}
+
+/* ==========================================
+   APLICA A MESMA FOTO NOS BANNERS 2 E 3 COM VÉU SUAVE
+========================================== */
+.patty-carousel .slide-b2b {
+    background-image: 
+        linear-gradient(90deg, rgba(127, 29, 29, 0.72) 0%, rgba(127, 29, 29, 0.35) 50%, rgba(127, 29, 29, 0.15) 100%),
+        url('imagens/banner-cafe-patty.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+.patty-carousel .slide-partners {
+    background-image: 
+        linear-gradient(90deg, rgba(6, 78, 59, 0.72) 0%, rgba(6, 78, 59, 0.35) 50%, rgba(6, 78, 59, 0.15) 100%),
+        url('imagens/banner-cafe-patty.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+@media (max-width: 860px) {
+    .patty-carousel .slide-b2b {
+        background-image: 
+            linear-gradient(180deg, rgba(127, 29, 29, 0.74) 0%, rgba(127, 29, 29, 0.38) 55%, rgba(127, 29, 29, 0.16) 100%),
+            url('imagens/banner-cafe-patty.jpg') !important;
+        background-position: center bottom !important;
+    }
+
+    .patty-carousel .slide-partners {
+        background-image: 
+            linear-gradient(180deg, rgba(6, 78, 59, 0.74) 0%, rgba(6, 78, 59, 0.38) 55%, rgba(6, 78, 59, 0.16) 100%),
+            url('imagens/banner-cafe-patty.jpg') !important;
+        background-position: center bottom !important;
     }
 }
